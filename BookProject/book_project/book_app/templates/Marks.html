@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marks</title>
+</head>
+<body>
+    <h2>User marks:{{marks}}</h2>
+    {% if marks > 80 %}
+        <h1> A Grade </h1>
+    {% elif marks > 70 %}
+        <h1> B Grade </h1>
+    {% elif marks > 60 %}
+        <h1>C Grade</h1>
+    {% elif marks > 50 %}
+        <h1> D Grade </h1>
+    {% elif marks > 40 %}
+        <h1>E Grade</h1>
+    {% else %}
+        <h1>Fail</h1>
+    {% endif %}
+</body>
+</html>

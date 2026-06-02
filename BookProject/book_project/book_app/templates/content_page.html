@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Content Page</title>
+    <style>
+        /* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #fdfd96, #b2f7ef); /* soft yellow + aqua */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Form Container */
+form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: left;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #4caf50; /* soft green */
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #555;
+}
+
+/* Inputs + Textarea */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+/* Button */
+button {
+  width: 100%;
+  background-color: #ffb347; /* soft orange */
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ffa07a; /* lighter coral-orange */
+}
+
+    </style>
+</head>
+<body>
+  <form>
+    <h1>This is a Contact Page</h1>
+
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" placeholder="Enter your message"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+  <br>
+    <a href="http://127.0.0.1:8000/book/home/">Home Page</a>
+</body>
+</html>

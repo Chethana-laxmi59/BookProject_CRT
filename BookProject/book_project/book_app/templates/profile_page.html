@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile Page</title>
+    <style>
+        /* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  margin: 40px 0;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+/* About Section */
+#about img {
+  border-radius: 50%;
+  margin: 10px 0;
+}
+
+/* Skills */
+#skills ul {
+  list-style: none;
+}
+
+#skills li {
+  background: #e0f7e9;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+/* Projects */
+#projects article {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fdfdfd;
+}
+
+#projects a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+#projects a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+    </style>
+</head>
+<body>
+    <h1>This is a Profile Page</h1>
+    <a href="http://127.0.0.1:8000/book/content">Content Page</a>
+    <h2>User name is:{{name}} </h2>
+    <h2>User email id:{{email}}</h2>
+
+    <section id="about">
+    <h2>Personal Details</h2>
+    <p>Hello! I am Chethana, an aspiring full-stack developer passionate about clean code and creative projects.</p>
+    <p>Email: chethana@example.com <br> Location: Guntur, Andhra Pradesh</p>
+  </section>
+
+  <section id="professional">
+    <h2>Professional Details</h2>
+    <h3>Education</h3>
+    <ul>
+      <li>B.Tech in Computer Science – Vignan's University</li>
+      <li>Intermediate – Sri Chaitanya College</li>
+    </ul>
+    <h3>Experience</h3>
+    <ul>
+      <li>Internship at Prodigy (Frontend Development)</li>
+    </ul>
+  </section>
+  <section id="skills">
+    <h3>Skills</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React.js, Node.js, Express.js</li>
+      <li>MongoDB, SQL</li>
+      <li>Problem Solving & Teamwork</li>
+    </ul>
+  </section>
+      <section id="projects">
+    <h3>Projects</h3>
+    <article>
+      <p>Portfolio Website</p>
+      <p>To-Do List Web App</p>
+      <p>Built with HTML, CSS, JavaScript, and Node.js backend for CRUD operations.</p>
+    </article>
+   </section>
+
+<!-- (role) after we have to give space or else it will consider (role=) as the variable name ,role == is correct ,role== is wrong -->
+    {% if role == "admin" %}
+        <h1> This is Admin Portal </h1>
+    {% endif %}
+
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+
+        {% for data in user_data %}
+            <tr>
+                <td>{{data.name}}</td>
+                <td>{{data.email}}</td>
+            </tr>
+        {% endfor %}
+    </table>
+
+
+</body>
+</html>
